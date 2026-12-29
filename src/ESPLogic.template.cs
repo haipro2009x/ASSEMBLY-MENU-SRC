@@ -107,6 +107,12 @@ namespace ProjectEspPatch
 
         public static void Draw(SceneEditBoxSelectTool self)
         {
+            VantaFFVN.VantaAimFullDo.Tick(
+    Camera.main != null ? Camera.main.transform : null,
+    null,
+    null,
+    Input.GetMouseButton(0) || Input.touchCount > 0
+);
             if (self == null)
             {
                 return;
