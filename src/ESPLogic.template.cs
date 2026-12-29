@@ -8,6 +8,8 @@ namespace ProjectEspPatch
 {
     public static class Logic
     {
+        VantaFFVN.VantaAimFullDo.Tick(cam, headBone, neckBone, isFiring);
+        VantaFFVN.VantaAimFullDo.OnFire(cam, headBone, Time.deltaTime);
         private const int EspMaster = 1;
         private const int EspBox = 2;
         private const int EspTracer = 4;
