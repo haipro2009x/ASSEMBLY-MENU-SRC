@@ -111,8 +111,7 @@ namespace ProjectEspPatch
     Camera.main != null ? Camera.main.transform : null,
     null,
     null,
-    Input.GetMouseButton(0) || Input.touchCount > 0
-);
+    Input.GetMouseButton(0) || Input.touchCount > 0);
             if (self == null)
             {
                 return;
